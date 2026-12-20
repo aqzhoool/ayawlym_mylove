@@ -1,1 +1,0 @@
-# ayawlym_mylove
